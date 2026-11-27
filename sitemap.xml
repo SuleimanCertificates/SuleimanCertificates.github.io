@@ -5,7 +5,7 @@
   <!-- Main Showcase Hub -->
   <url>
     <loc>https://suleimancertificates.github.io/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -18,42 +18,42 @@
   <!-- Category: AI & Machine Learning -->
   <url>
     <loc>https://suleimancertificates.github.io/categories/ai/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <!-- Category: Bioinformatics & Health -->
   <url>
     <loc>https://suleimancertificates.github.io/categories/bio/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <!-- Category: Computer Science & IT -->
   <url>
     <loc>https://suleimancertificates.github.io/categories/cs/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <!-- Category: Data Science & Math -->
   <url>
     <loc>https://suleimancertificates.github.io/categories/data/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <!-- Category: Startups & Business -->
   <url>
     <loc>https://suleimancertificates.github.io/categories/business/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <!-- Category: Honors & Others -->
   <url>
     <loc>https://suleimancertificates.github.io/categories/other/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -139,6 +139,18 @@
       <image:loc>https://suleimancertificates.github.io/certificate-CRO2026-17051718-M4RY-DK528.png</image:loc>
       <image:title>Modern Sağlık Sistemlerinde Yapay Zeka Paneli Certificate</image:title>
       <image:caption>Modern Sağlık Sistemlerinde Yapay Zeka Paneli awarded by Crossfield Society Masterclass to Suleiman Hajizadeh</image:caption>
+    </image:image>
+  </url>
+  <!-- Certificate: International Scientific Symposium on Ecological, Biological and Medical Aspects of Urban Planning -->
+  <url>
+    <loc>https://suleimancertificates.github.io/certificates/imb-anas-urban-planning-symposium-2026/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://suleimancertificates.github.io/IMB-ANAS-Urban-Planning-Symposium-2026.jpg</image:loc>
+      <image:title>International Scientific Symposium on Ecological, Biological and Medical Aspects of Urban Planning Certificate</image:title>
+      <image:caption>International Scientific Symposium on Ecological, Biological and Medical Aspects of Urban Planning awarded by Institute of Molecular Biology (Ministry of Science and Education) &amp; ANAS Division of Biological and Medical Sciences to Suleiman Hajizadeh</image:caption>
     </image:image>
   </url>
   <!-- Certificate: Mystery Sequence Identifier & BLAST Automation (RTP) -->

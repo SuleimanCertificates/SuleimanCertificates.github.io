@@ -1,7 +1,7 @@
 /**
  * SuleimanCertificates — Official Dataset (ES Module)
  * Auto-synced from SuleimanCertificates Data Vault.
- * Total Certificates: 34
+ * Total Certificates: 35
  */
 
 export const categories = [
@@ -219,6 +219,33 @@ export const certificates = [
       "Medical Diagnostics",
       "Digital Health",
       "AI in Medicine"
+    ]
+  },
+  {
+    "id": "imb-anas-urban-planning-symposium-2026",
+    "title": "International Scientific Symposium on Ecological, Biological and Medical Aspects of Urban Planning",
+    "title_az": "Şəhərsalmanın Ekoloji, Bioloji və Tibbi Aspektləri: Davamlı və Sağlam Şəhər Mühiti — Beynəlxalq Elmi Simpozium",
+    "issuer": "Institute of Molecular Biology (Ministry of Science and Education) & ANAS Division of Biological and Medical Sciences",
+    "issuer_badge": "IMB / AMEA",
+    "instructor": "Academician Irada Huseynova (Head of the Symposium)",
+    "category": "bio",
+    "date": "2026-10-16",
+    "date_display": "15–16 Oktyabr 2026",
+    "image": "IMB-ANAS-Urban-Planning-Symposium-2026.jpg",
+    "pdf": "IMB-ANAS-Urban-Planning-Symposium-2026.pdf",
+    "credential_id": "IMB-ANAS-URBAN-2026",
+    "verify_url": null,
+    "description": "Certificate of Participation awarded to Suleyman Hajizadeh for participating in the International Scientific Symposium on 'Ecological, Biological and Medical Aspects of Urban Planning: Sustainable and Healthy Urban Environment' (October 15–16, 2026), jointly organized by the Ministry of Science and Education of the Republic of Azerbaijan, the Institute of Molecular Biology, and the Azerbaijan National Academy of Sciences (Division of Biological and Medical Sciences).",
+    "description_az": "Azərbaycan Respublikası Elm və Təhsil Nazirliyi, Molekulyar Biologiya İnstitutu və AMEA-nın Biologiya və Tibb Elmləri Bölməsinin birgə təşkilatçılığı ilə 15–16 oktyabr 2026-cı il tarixlərində keçirilmiş 'Şəhərsalmanın Ekoloji, Bioloji və Tibbi Aspektləri: Davamlı və Sağlam Şəhər Mühiti' mövzusunda Beynəlxalq Elmi Simpoziumda iştiraka görə Süleyman Hacızadəyə təqdim edilmiş rəsmi sertifikat.",
+    "tags": [
+      "Molecular Biology",
+      "Urban Ecology",
+      "Environmental Health",
+      "Medical Biology",
+      "Sustainable Urban Planning",
+      "Scientific Symposium",
+      "ANAS",
+      "Institute of Molecular Biology"
     ]
   },
   {
