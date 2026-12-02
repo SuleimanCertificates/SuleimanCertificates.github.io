@@ -1,7 +1,7 @@
 /**
  * SuleimanCertificates — Official Dataset (ES Module)
  * Auto-synced from SuleimanCertificates Data Vault.
- * Total Certificates: 35
+ * Total Certificates: 36
  */
 
 export const categories = [
@@ -219,6 +219,32 @@ export const certificates = [
       "Medical Diagnostics",
       "Digital Health",
       "AI in Medicine"
+    ]
+  },
+  {
+    "id": "bionest-molecular-genetic-prenatal-diagnostics-2026",
+    "title": "Molecular Genetic Methods in Prenatal Diagnostics (Scientific Webinar)",
+    "title_az": "Prenatal Diaqnostikada Molekulyar Genetik Metodlar (Elmi Vebinar)",
+    "issuer": "BioNest",
+    "issuer_badge": "BioNest",
+    "instructor": "Gulchin Karimova (Medical Genetics Specialist) & Kifayat Aliyeva (Community Lead, BioNest)",
+    "category": "bio",
+    "date": "2026-11-22",
+    "date_display": "22 Noyabr 2026",
+    "image": "BioNest-Molecular-Genetic-Methods-Prenatal-Diagnostics-2026.jpg",
+    "pdf": "BioNest-Molecular-Genetic-Methods-Prenatal-Diagnostics-2026.pdf",
+    "credential_id": "BIONEST-PRENATAL-2026",
+    "verify_url": null,
+    "description": "Certificate of Active Participation awarded to Suleiman Hajizade Mehdi in recognition of active participation and engagement in the scientific webinar 'Molecular Genetic Methods in Prenatal Diagnostics', organized by BioNest on November 22, 2026, led by Medical Genetics Specialist Gulchin Karimova.",
+    "description_az": "BioNest tərəfindən 22 noyabr 2026-cı il tarixində təşkil olunmuş və tibbi genetika mütəxəssisi Gülçin Kərimovanın təqdimatında keçirilmiş 'Prenatal Diaqnostikada Molekulyar Genetik Metodlar' mövzusunda elmi vebinarda fəal iştiraka görə Süleyman Hacızadə Mehdiyə təqdim edilmiş rəsmi sertifikat.",
+    "tags": [
+      "Molecular Genetics",
+      "Prenatal Diagnostics",
+      "Medical Genetics",
+      "BioNest",
+      "Genomics",
+      "Clinical Diagnostics",
+      "Scientific Webinar"
     ]
   },
   {

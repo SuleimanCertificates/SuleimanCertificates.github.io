@@ -3,10 +3,10 @@
 [![GitHub Pages](https://img.shields.io/badge/Live%20Website-suleimancertificates.github.io-2ea44f?style=flat&logo=googlechrome)](https://suleimancertificates.github.io/)
 [![Organization](https://img.shields.io/badge/GitHub%20Org-SuleimanCertificates-181717?style=flat&logo=github)](https://github.com/SuleimanCertificates)
 [![Data Vault](https://img.shields.io/badge/Data%20Vault-SuleimanCertificates-blue?style=flat&logo=databricks)](https://github.com/SuleimanCertificates/SuleimanCertificates)
-[![Total Certificates](https://img.shields.io/badge/Certificates-35%20Verified-0070f3?style=flat&logo=codewars)](https://suleimancertificates.github.io/)
+[![Total Certificates](https://img.shields.io/badge/Certificates-36%20Verified-0070f3?style=flat&logo=codewars)](https://suleimancertificates.github.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat)](LICENSE)
 
-Bu veb layihə [SuleimanCertificates](https://github.com/SuleimanCertificates) təşkilatının rəsmi GitHub Pages platformasıdır. Portal Süleyman Hacızadənin Süni İntellekt, Bioinformatika, Kompüter Elmləri, Məlumat Analitikası və Sahibkarlıq sahələrində əldə etdiyi 35 rəsmi beynəlxalq sertifikatını yüksək performanslı, axtarış sistemlərinə tam uyğunlaşdırılmış və interaktiv vitrin formatında nümayiş etdirir.
+Bu veb layihə [SuleimanCertificates](https://github.com/SuleimanCertificates) təşkilatının rəsmi GitHub Pages platformasıdır. Portal Süleyman Hacızadənin Süni İntellekt, Bioinformatika, Kompüter Elmləri, Məlumat Analitikası və Sahibkarlıq sahələrində əldə etdiyi 36 rəsmi beynəlxalq sertifikatını yüksək performanslı, axtarış sistemlərinə tam uyğunlaşdırılmış və interaktiv vitrin formatında nümayiş etdirir.
 
 Veb sayt: [https://suleimancertificates.github.io/](https://suleimancertificates.github.io/)
 
@@ -28,7 +28,7 @@ Veb sayt: [https://suleimancertificates.github.io/](https://suleimancertificates
 
 - **Sahələr üzrə İxtisaslaşma Kateqoriyaları**:
   - Süni İntellekt & ML (6 sertifikat)
-  - Bioinformatika & Səhiyyə (9 sertifikat)
+  - Bioinformatika & Səhiyyə (10 sertifikat)
   - Kompüter Elmləri & İT (5 sertifikat)
   - Məlumat Elmləri & Riyaziyyat (3 sertifikat)
   - Startap, Hakaton & Biznes (7 sertifikat)
@@ -57,10 +57,10 @@ SuleimanCertificates.github.io/
 ├── index.html       # Əsas vitrin səhifəsi və axtarış motoru metadatası
 ├── styles.css       # Müasir dizayn sistemi və mövzu dəyişənləri
 ├── app.js          # İnteraktiv müştəri məntiqi (Axtarış, filtrləmə, modal pəncərə)
-├── data.js         # 35 sertifikatın strukturlaşdırılmış məlumat bazası (ES Module)
+├── data.js         # 36 sertifikatın strukturlaşdırılmış məlumat bazası (ES Module)
 ├── categories/     # Sahələr üzrə 6 fərdi indeks səhifəsi
-├── certificates/   # Hər sertifikat üçün 35 fərdi statik URL səhifəsi
-├── sitemap.xml     # Google Image dəstəkli 42 URL-lik axtarış xəritəsi
+├── certificates/   # Hər sertifikat üçün 36 fərdi statik URL səhifəsi
+├── sitemap.xml     # Google Image dəstəkli 43 URL-lik axtarış xəritəsi
 ├── robots.txt      # Axtarış botları üçün icazə qaydaları
 ├── feed.xml        # RSS 2.0 / Atom yayım axını
 ├── site.webmanifest# PWA tətbiq manifesti
